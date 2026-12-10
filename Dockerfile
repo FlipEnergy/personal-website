@@ -1,4 +1,4 @@
-FROM nginx:1.31.10 AS nginx
+FROM nginx:1.31.11 AS nginx
 
 # Run as the image's unprivileged nginx user (uid 101): move the pid file and
 # temp paths to /tmp, and listen on 8080 (see nginx.conf).
